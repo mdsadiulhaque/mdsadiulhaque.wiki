@@ -3,7 +3,7 @@
 Welcome to the **GitHub Wiki** of **Md Sadiul Haque** 👋
 
 🚀 CFO @ [ShushilLife.com](https://shushillife.com)  
-🎓 CSE Student @ Dhaka International University  
+🎓 BSc in CSE @ Dhaka International University  
 💼 Data Science Engineer | 💡 Business & AI Enthusiast  
 
 This wiki includes my featured projects, skills, and ways to collaborate or reach out.
@@ -46,11 +46,12 @@ This wiki includes my featured projects, skills, and ways to collaborate or reac
 | Technology   | Expertise | Use Case                        |
 |--------------|-----------|----------------------------------|
 | Python       | 🔥🔥🔥🔥🔥  | ML, Data Processing, Visualization |
-| Power BI     | 🔥🔥🔥🔥   | Business Dashboards             |
-| Tableau      | 🔥🔥🔥     | Visual Storytelling             |
-| JavaScript   | 🔥🔥🔥     | Interactive Frontend Scripts    |
-| Jupyter      | 🔥🔥🔥     | Prototyping ML Models           |
-| GitHub       | 🔥🔥🔥🔥   | Collaboration & Version Control |
+| Power BI     | 🔥🔥🔥🔥🔥  | Business Dashboards             |
+| Tableau      | 🔥🔥🔥🔥🔥  | Visual Storytelling             |
+| Jupyter      | 🔥🔥🔥🔥🔥  | Prototyping ML Models           |
+| GitHub       | 🔥🔥🔥🔥    | Collaboration & Version Control |
+| JavaScript   | 🔥🔥🔥      | Interactive Frontend Scripts    |
+
 
 ---
 
