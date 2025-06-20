@@ -8,14 +8,6 @@ Welcome to the **GitHub Wiki** of **Md Sadiul Haque** 👋
 
 This wiki includes my featured projects, skills, and ways to collaborate or reach out.
 
----
-
-## 📂 Wiki Contents
-- [📁 Projects](./Projects.md)
-- [🛠️ Tech Stack](./Tech-Stack.md)
-- [🧠 About Me](./About-Me.md)
-- [🤝 Contributing](./Contributing.md)
-- [📬 Contact](./Contact.md)
 
 ---
 
